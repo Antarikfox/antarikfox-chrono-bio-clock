@@ -2,11 +2,20 @@
 
 # CHRONO / 03 BIO
 
+![CHRONO / 03 BIO — Antarikfox Design Lab promotional banner](docs/design-lab-banner.svg)
+
 ### A little mecha. A little nature. Always on time.
 
 **Home Assistant dashboard clock · by Antarikfox**
 
-![Version](https://img.shields.io/badge/version-1.2.0-ffad06?style=flat-square)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/hacs/default/blob/master/plugin)
+[![Latest release](https://img.shields.io/github/v/release/Antarikfox/antarikfox-chrono-bio-clock?label=release&color=ef9c46)](https://github.com/Antarikfox/antarikfox-chrono-bio-clock/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/Antarikfox/antarikfox-chrono-bio-clock?style=flat&color=efb34d)](https://github.com/Antarikfox/antarikfox-chrono-bio-clock/stargazers)
+[![Release asset downloads](https://img.shields.io/github/downloads/Antarikfox/antarikfox-chrono-bio-clock/total?label=release%20downloads&color=29a8ac)](https://github.com/Antarikfox/antarikfox-chrono-bio-clock/releases)
+
+[![Open in HACS via My Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Antarikfox&repository=antarikfox-chrono-bio-clock&category=plugin)
+
+<sub>Download counts refer to GitHub release assets, not unique HACS installs.</sub>
 ![Home Assistant](https://img.shields.io/badge/Home_Assistant-custom_card-41bdf5?style=flat-square)
 ![Languages](https://img.shields.io/badge/languages-EN%20%2F%20RU-dae2e7?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-73a75b?style=flat-square)
@@ -20,6 +29,12 @@
 A custom clock card with white mecha armor, warm amber digits and pockets of preserved moss. Frosted panels reveal circuit boards; speakers, lenses and a guarded toggle complete the instrument.
 
 The time and date are live. The case illustration is static. The digits use a purpose-built SVG segment grid with consistent thickness, clean gaps and a shared rightward slant, so they stay crisp at different dashboard sizes.
+
+## CHRONO / 03 BIO in motion
+
+![CHRONO / 03 BIO animated design tour](docs/design-lab-tour.svg)
+
+*12-second animated design tour, using a stylized illustration, not the actual interface. Not a recording of live card behavior.* [Open the animation](docs/design-lab-tour.svg) if the embedded preview is static.
 
 ## Features
 
@@ -132,3 +147,16 @@ Validation covers local-time/date rollover, overnight dimming, language selectio
 ## License and credits
 
 MIT. Code and artwork package by **Antarikfox**. Artwork created with AI assistance; live digit geometry and card behavior are implemented in code. This is an independent community project, not an official Home Assistant product.
+
+## Antarikfox Design Lab 🦊
+
+Independent Home Assistant community projects by Antarikfox. All four repositories are listed in the default HACS catalog.
+
+| Project | What it does |
+| --- | --- |
+| [Antarikfox Studio](https://github.com/Antarikfox/Antarikfox-HA-card-Studio) | Visual dashboard and glass card designer |
+| [OBSIDIAN-6](https://github.com/Antarikfox/obsidian-6-card) | Six-tube biomechanical Nixie clock |
+| **CHRONO / 03 BIO (this project)** | Mecha clock with amber digits and moss |
+| [TITAN HATCH](https://github.com/Antarikfox/titan-climate-card) | Climate telemetry and 24-hour graphs |
+
+[Explore Antarikfox on GitHub](https://github.com/Antarikfox) · [HACS default catalog](https://github.com/hacs/default/blob/master/plugin)
